@@ -2,6 +2,8 @@
 
 With TXM you can organize your boardgame, miniatures game or card game tournament. Specialist on FFG games this app will be extended for other games as well.
 
+The current version can be find here: [Releases](https://github.com/Sharpdeveloper/TXM/releases)
+
 ## I. Content
 
 I.   Content  
