@@ -37,9 +37,7 @@ IV.  User Manual
 * Print pairing stripes for easy distribution and recollection  
 * Optional Teamprotection in the first round (not recommend at offical tournaments like Store Championships, Regionals and so on)  
 * CSV Import
-
 ** save your participant excel list as csv and import it
-
 ** you can see and download an example here: [ImportCSVExample.CSV](https://github.com/Sharpdeveloper/TXM/blob/master/Examples/ImportCSVExample.CSV)
 
 
