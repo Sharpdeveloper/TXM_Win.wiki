@@ -32,12 +32,14 @@ IV.  User Manual
 ** Customable background image  
 ** Separate window for projector  
 ** Settings and current time additionally on the main screen for the organizer  
-* Randomizer for lottery or what else you can image  
-* Special window for projector with pairings and table  
-* Fixed table number for player (e. g. wheel chair drivers)  
+* Special window for projector with pairings and table with resizable text size by pressing [CTRL] & +/-
+* Fixed table number for player (e. g. wheel chair drivers, streaming/filming)  
 * Print pairing stripes for easy distribution and recollection  
-** Print the detailed red or blue damage deck (in english or german), so the first enemy can check a players damage deck for completeness
 * Optional Teamprotection in the first round (not recommend at offical tournaments like Store Championships, Regionals and so on)  
+* CSV Import
+** save your participant excel list as csv and import it
+** you can see and download an example here: [ImportCSVExample.CSV](https://github.com/Sharpdeveloper/TXM/blob/master/Examples/ImportCSVExample.CSV)
+
 
 ## III. Supported Games
 
