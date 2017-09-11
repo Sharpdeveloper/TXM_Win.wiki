@@ -41,7 +41,16 @@ IV.  User Manual
 
 ## III. Supported Games
 
-* X-Wing Miniatures Game by FFG
+* A Game of Thrones™: The Card Game 2nd Edition
+* Android Netrunner: The Card Game
+* Legend of the Five Rings™: The Card Game (experimental)
+* Runewars Miniatures Game
+* Star Wars™: Armada
+* Star Wars™: Destiny
+* Star Wars™: Imperial Assault
+* Star Wars™: Legion (experimental)
+* Star Wars™: The Card Game
+* Star Wars™: X-Wing™ Miniatures Game
 
 ## IV. User Manual
 
