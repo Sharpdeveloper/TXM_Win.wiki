@@ -9,6 +9,7 @@ The current version can be find here: [Releases](https://github.com/Sharpdevelop
 I.   Content  
 II.  Features  
 III. Supported Games  
+IV.  User Manual
 
 ## II. Features
 
@@ -41,3 +42,7 @@ III. Supported Games
 ## III. Supported Games
 
 * X-Wing Miniatures Game by FFG
+
+## IV. User Manual
+
+The manual is a work in progress. Please be patient. Some features might not be intuative, so im trying to explain them here: [User Manual](https://github.com/Sharpdeveloper/TXM/wiki/User-Manual) And hopefully I can create a full manual later on...
