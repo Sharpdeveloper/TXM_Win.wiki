@@ -12,5 +12,5 @@ The manual is a work in progress. Please be patient. Some features might not be 
    1. Remove player from the tournament (if the tournament not started)
    1. Drop player from the tournament (if the tournament is started)
    1. Disqualify player from the tournament (only accessible if the tournament started)
-1. [Enter players score](https://github.com/Sharpdeveloper/TXM/wiki/Enter-the-players-score)
+1. [Enter players score](https://github.com/Sharpdeveloper/TXM/wiki/Enter-players-score)
 1. 
