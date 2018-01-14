@@ -13,4 +13,4 @@ The manual is a work in progress. Please be patient. Some features might not be 
    1. Drop player from the tournament (if the tournament is started)
    1. Disqualify player from the tournament (only accessible if the tournament started)
 1. [Enter players score](https://github.com/Sharpdeveloper/TXM/wiki/Enter-players-score)
-1. 
+1. [How to use the Timer](https://github.com/Sharpdeveloper/TXM/wiki/How-to-use-the-Timer)
