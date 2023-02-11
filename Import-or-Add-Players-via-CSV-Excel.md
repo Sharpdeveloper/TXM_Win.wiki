@@ -1,5 +1,3 @@
-# Import or Add Players via CSV/Excel
-
 If you want to import players via CSV (or Excel) you need to have the file in a specific format. You can check example files here: [Examples](https://github.com/Sharpdeveloper/TXM/tree/master/Examples)
 
 The columns must have the following order:
