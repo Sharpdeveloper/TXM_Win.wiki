@@ -5,9 +5,11 @@ The manual is a work in progress. Please be patient. Some features might not be 
 1. Create a new Tournament
    1. Via menu
    1. Via T3 import
-   1. Via Excel import
+   1. [Via Excel import](https://github.com/Sharpdeveloper/TXM/wiki/Import-or-Add-Players-via-CSV-Excel)
 1. Add player (only needed if you create the Tournament via menu or want to add player which aren't in the T3 or Excel file)
 1. Edit player
+   1. Via the Menu
+   1. [Via CSV Add](https://github.com/Sharpdeveloper/TXM/wiki/Import-or-Add-Players-via-CSV-Excel)
 1. Remove player
    1. Remove player from the tournament (if the tournament not started)
    1. Drop player from the tournament (if the tournament is started)
