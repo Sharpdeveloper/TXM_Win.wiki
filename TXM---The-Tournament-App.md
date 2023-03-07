@@ -1,5 +1,3 @@
-# TXM - Tournament App
-
 With TXM you can organize your boardgame, miniatures game or card game tournament.
 
 The current version can be find here: [Releases](https://github.com/Sharpdeveloper/TXM/releases)
